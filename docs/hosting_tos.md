@@ -1,3 +1,8 @@
+---
+layout: default
+title: LANVEX Hosting – Terms of Service
+---
+
 # LANVEX Hosting – Terms of Service
 
 **Last updated:** November 29, 2026

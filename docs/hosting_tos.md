@@ -5,7 +5,7 @@ title: LANVEX Hosting – Terms of Service
 
 # LANVEX Hosting – Terms of Service
 
-**Last updated:** November 29, 2026
+**Last updated:** December 6, 2026
 
 By purchasing, subscribing to, or using LANVEX Hosting services, you agree to the following Terms of Service.
 
